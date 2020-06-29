@@ -28,6 +28,7 @@ Om ook structuur te houden in de styling hebben we dit opgedeeld in modules.
 We hebben de applicatie in de 3 lagen van Browser Technologies opgebouwd. Ik heb mij hier persoonlijk niet heel veel mee bezig gehouden, maar een teamlid Marissa heeft deze methode uitgewerkt. Hieronder dan ook haar beschrijving:
 
 > Marissa Verdonck
+<br>
 `Ik heb me gericht op progressive enhancement bij het ontwerpen van de Conversational UI. Ik wou dat de app voor iedereen toegankelijk is, ook voor mensen zonder JS of CSS. Met JS kan je bijvoorbeeld met de scrollbuttons zien waar je bent en kan je hiermee navigeren. Als er geen JS aanwezig is, zullen deze buttons weg zijn maar kan de gebruiker wel gewoon scrollen of op "volgende" klikken.`
 
 `Ik heb gelet op de core functionaliteit, de gebruiker moet herinneringen op kunnen slaan. In dit voorbeeld wil de gebruiker een titel geven in de Conversational UI. Er verschijnt een textwolkje, zonder JS verschijnt dit niet. De gebruiker kan wel nog gewoon een antwoord geven wat blijft staan in de balk, dit wordt doorgestuurd naar de server.`
