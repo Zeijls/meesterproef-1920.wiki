@@ -6,7 +6,7 @@ Bekijk hier de [Design Rationale](https://docs.google.com/document/d/1C6x1odMwO2
 - [Product Biografie](https://docs.google.com/document/d/1ZHJ0GPF6hbhFWCe6c8X16jg4N3rA1Qc65oektshCG64/edit)
 
 # Reflectie 
-- Persoonlijke reflectie
+- [Persoonlijke reflectie](https://github.com/Zeijls/meesterproef-1920/wiki/Reflectie)
 
 
 # Criteria en beoordeling
