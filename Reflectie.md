@@ -2,9 +2,25 @@
 
 ## Web App From Scratch
 
+<details> 
+<summary>Criteria</summary>
+<img width="1135" alt="Screenshot 2020-06-29 at 13 52 18" src="https://user-images.githubusercontent.com/45422060/86001830-c3c58900-ba0f-11ea-90ac-bf6085c0721f.png">
+
+</details>
+
 ## CSS to the Rescue
+<details> 
+<summary>Criteria</summary>
+<img width="953" alt="Screenshot 2020-06-29 at 13 53 47" src="https://user-images.githubusercontent.com/45422060/86001990-fbcccc00-ba0f-11ea-9a66-f58a7123a428.png">
+</details>
+
 
 ## Browser Technologies
+
+<details> 
+<summary>Criteria</summary>
+<img width="901" alt="Screenshot 2020-06-29 at 13 55 20" src="https://user-images.githubusercontent.com/45422060/86002118-30408800-ba10-11ea-949c-83cc12481490.png">
+</details>
 
 ## Web Design
 
@@ -12,11 +28,25 @@
 <summary>Criteria</summary>
 <img width="904" alt="Screenshot 2020-06-29 at 13 50 29" src="https://user-images.githubusercontent.com/45422060/86001738-9f69ac80-ba0f-11ea-996d-6e0652a593a9.png">
 
-</details
+</details>
 
 ## Real Time Web
 
+<details> 
+<summary>Criteria</summary>
+<img width="905" alt="Screenshot 2020-06-29 at 13 55 58" src="https://user-images.githubusercontent.com/45422060/86002258-65e57100-ba10-11ea-82ba-34559734dce4.png">
+
+
+</details>
+
 ## Progressive Web Apps
+
+<details> 
+<summary>Criteria</summary>
+<img width="900" alt="Screenshot 2020-06-29 at 13 56 05" src="https://user-images.githubusercontent.com/45422060/86002239-5ebe6300-ba10-11ea-8f8b-57b1ce64d70c.png">
+
+
+</details>
 
 # Samenwerking
 
