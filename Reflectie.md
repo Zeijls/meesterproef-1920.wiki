@@ -42,6 +42,15 @@ _`Ik heb gelet op de core functionaliteit, de gebruiker moet herinneringen op ku
 ## Web Design
 
 Tijdens de gehele meesterproef zijn we in contact geweest met de klant. Iedere week hadden we een meeting waarin we de voortgang, ontwerpkeuzes en feedback bespraken. Daarnaast hadden we bijna iedere dag contact via slack voor korte vragen. 
+
+In de afgelopen 5 weken heb ik vooral gemerkt dat ik het soms lastig vond als mijn voorkeur naar een andere keuze ging als dat de klant wilde. Naarmate we verder kwamen in de meesterproef kon ik hier een stuk beter mee omgaan, en durfde ik ook meer uit te leggen wat mijn mening was en waarom. Doordat ik mijn mening deelde met de opdrachtgever werden er soms ook andere keuzes gemaakt en dat vond ik super leuk. 
+
+De klant had al een grot onderzoek gedaan naar de invloed van muziek op Alzheimer patienten. We probeerde met vragen zo veel mogelijk van hun kennis te gebruiken voor de doelgroep. De vragen en presentaties voor het contact met de opdrachtgever bereidde we met het team van te voren voor. Dit deden we om een zo duidelijk mogelijk verhaal over te brengen. 
+
+De app moet makkelijk te begrijpen zijn voor alle verzorgers van de patiënten. Om een duidelijk beeld te krijgen van de punten die het meest van belang waren voor het product schreven we een User Scenario. 
+
+De User needs stonden voorop. De app moet makkelijk in gebruik zijn voor alle verzorgers van de patiënten. Om duidelijk te hebben voor wie we een product ontwikkelen schreven we een User Scenario. Met deze informatie zijn we begonnen met de eerste iteratie van de applicatie. Door feedback van de opdrachtgever konden we wekelijks verder itereren. 
+
 <details> 
 <summary>Criteria</summary>
 <img width="904" alt="Screenshot 2020-06-29 at 13 50 29" src="https://user-images.githubusercontent.com/45422060/86001738-9f69ac80-ba0f-11ea-996d-6e0652a593a9.png">
@@ -49,6 +58,15 @@ Tijdens de gehele meesterproef zijn we in contact geweest met de klant. Iedere w
 </details>
 
 ## Real Time Web
+
+In de afgelopen 5 weken ben ik veel bezig geweest met het technische aspect. Hier heb ik voor gekozen omdat ik voor de meesterproef technisch nog niet super sterk was en hier nog heel veel in kon leren. Samen met Coen heb ik me gericht op de Spotify API. Met de API waren er verschillende features die wij samen wilde realiseren:
+
+- Muziek zoeken
+- Muziek opslaan in favorieten
+- Muziek opslaan in een herinnering
+- Suggesties weergeven
+
+Doordat we beperkt aantal tijd hadden moesten we keuzes maken en hebben we helaas niet met een algoritme gewerkt om suggesties weer te geven. Verder zijn de features wel toegepast in de applicatie.
 
 <details> 
 <summary>Criteria</summary>
@@ -58,7 +76,9 @@ Tijdens de gehele meesterproef zijn we in contact geweest met de klant. Iedere w
 </details>
 
 ## Progressive Web Apps
+In de applicatie hebben we server side en client side gewerkt. Daarnaast hebben we een manifest en service worker aan de applicatie toegevoegd. Hier is een ander teamlid mee aan de slag gegaan. 
 
+We hebben geen tijd gestoken in het optimaliseren van de applicatie. Dit had ik graag nog willen doen, maar door een tijdnood hebben we dit achterwege gelaten. 
 <details> 
 <summary>Criteria</summary>
 <img width="900" alt="Screenshot 2020-06-29 at 13 56 05" src="https://user-images.githubusercontent.com/45422060/86002239-5ebe6300-ba10-11ea-8f8b-57b1ce64d70c.png">
