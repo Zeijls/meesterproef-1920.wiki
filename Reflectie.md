@@ -34,7 +34,6 @@ _`Ik heb me gericht op progressive enhancement bij het ontwerpen van de Conversa
 
 _`Ik heb gelet op de core functionaliteit, de gebruiker moet herinneringen op kunnen slaan. In dit voorbeeld wil de gebruiker een titel geven in de Conversational UI. Er verschijnt een textwolkje, zonder JS verschijnt dit niet. De gebruiker kan wel nog gewoon een antwoord geven wat blijft staan in de balk, dit wordt doorgestuurd naar de server.`_
 
-Criteria
 <details> 
 <summary>Criteria</summary>
 <img width="901" alt="Screenshot 2020-06-29 at 13 55 20" src="https://user-images.githubusercontent.com/45422060/86002118-30408800-ba10-11ea-949c-83cc12481490.png">
@@ -42,6 +41,7 @@ Criteria
 
 ## Web Design
 
+Tijdens de gehele meesterproef zijn we in contact geweest met de klant. Iedere week hadden we een meeting waarin we de voortgang, ontwerpkeuzes en feedback bespraken. Daarnaast hadden we bijna iedere dag contact via slack voor korte vragen. 
 <details> 
 <summary>Criteria</summary>
 <img width="904" alt="Screenshot 2020-06-29 at 13 50 29" src="https://user-images.githubusercontent.com/45422060/86001738-9f69ac80-ba0f-11ea-996d-6e0652a593a9.png">
