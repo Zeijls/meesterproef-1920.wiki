@@ -1,8 +1,9 @@
 # Vakcriteria
+In een team van 5 studenten heb ik tijdens de meesterproef gewerkt aan het project Glory Days. De samenwerking verliep erg goed. Iedere ochtend hadden we een overleg waar iedereen stond, wat er nog moest gebeuren en wie wat ging oppakken. Zodra iemand een vraag had sprong de rest snel bij. De communicatie verliep via Discord en Slack. 
 
 ## Web App From Scratch
 
-Voor de criteria van WAFS hebben we met het team de code opgedeeld in modules. Deze keuze hebben we gemaakt omdat het zo een enorme code base is en we het overzichtelijk willen houden. Daarnaast heb ik mezelf voor ik begon aan de meesterproef merkte ik dat ik JavaScript aardig onder de knie had maar nog niet zulke nette functies schreef. Ik heb voor ik begon mezelf het doel gesteld dat ik nette code wil schrijven die mooi en goed leesbaar is. Hiervoor heb ik mij verdiept in Functional Programming voor een [Weekly Nerd](https://github.com/Zeijls/weekly-nerd-1920/wiki/Functional-Programming). Deze methode heb ik tijdens de meesterproef toegepast. Doordat de functies zo klein mogelijk zijn en iedere functie ook maar een functionaliteit heeft konden de andere teamleden de code hergebruiken en goed begrijpen.  
+Voor de criteria van WAFS hebben we met het team de code opgedeeld in modules. Deze keuze hebben we gemaakt omdat het zo een enorme code base is en we het overzichtelijk willen houden. Voor ik begon aan de meesterproef merkte ik dat ik JavaScript aardig onder de knie had maar nog niet zulke nette functies schreef. Ik heb voor mezelf het doel gesteld dat ik nette code wil schrijven die mooi en goed leesbaar is. Hiervoor heb ik mij verdiept in Functional Programming voor een [Weekly Nerd](https://github.com/Zeijls/weekly-nerd-1920/wiki/Functional-Programming). Deze methode heb ik tijdens de meesterproef toegepast. Doordat de functies zo klein mogelijk zijn en iedere functie ook maar één functionaliteit heeft konden de andere teamleden de code hergebruiken en goed begrijpen.  
 <details> 
 <summary>Criteria</summary>
 <img width="1135" alt="Screenshot 2020-06-29 at 13 52 18" src="https://user-images.githubusercontent.com/45422060/86001830-c3c58900-ba0f-11ea-90ac-bf6085c0721f.png">
@@ -11,7 +12,7 @@ Voor de criteria van WAFS hebben we met het team de code opgedeeld in modules. D
 
 ## CSS to the Rescue
 
-Tijdens de meesterproef ben ik wat betreft het vak CSS to the Rescue doorgegaan met het ontdekken van nieuwe features in CSS. Zo heb ik bijvoorbeeld geleerd hoe je kunt rekenen met calc(), of de functionaliteit scroll snap uitgeprobeerd. 
+Tijdens de meesterproef ben ik wat betreft het vak CSS to the Rescue doorgegaan met het ontdekken van nieuwe features in CSS. Zo heb ik bijvoorbeeld geleerd hoe je kunt rekenen met calc(), en de functionaliteit scroll snap uitgeprobeerd. 
 
 Naast het ontdekken van nieuwe functies heb ik de afgelopen 5 weken alleen maar SASS geschreven en geen CSS. Ik hoorde al vaker mede studenten over SASS en dat het zo handig is, ik kende het nog niet dus wilde dit graag uitproberen. Het lijkt heel erg op CSS alleen er zitten wel een paar handige features in zoals het nesten van de code. Na de meesterproef zal ik nog meer gaan experimenteren met SASS want ik vind het fijn werken. 
 
@@ -30,9 +31,9 @@ We hebben de applicatie in de 3 lagen van Browser Technologies opgebouwd. Ik heb
 > Marissa Verdonck
 
 
-_`Ik heb me gericht op progressive enhancement bij het ontwerpen van de Conversational UI. Ik wou dat de app voor iedereen toegankelijk is, ook voor mensen zonder JS of CSS. Met JS kan je bijvoorbeeld met de scrollbuttons zien waar je bent en kan je hiermee navigeren. Als er geen JS aanwezig is, zullen deze buttons weg zijn maar kan de gebruiker wel gewoon scrollen of op "volgende" klikken.`_
+_`Ik heb me gericht op progressive enhancement bij het ontwerpen van de Conversational UI. Ik wou dat de app voor iedereen toegankelijk is, ook voor mensen zonder JS of CSS. Met JS kan je bijvoorbeeld met de scroll buttons zien waar je bent en kan je hiermee navigeren. Als er geen JS aanwezig is, zullen deze buttons weg zijn maar kan de gebruiker wel gewoon scrollen of op "volgende" klikken.`_
 
-_`Ik heb gelet op de core functionaliteit, de gebruiker moet herinneringen op kunnen slaan. In dit voorbeeld wil de gebruiker een titel geven in de Conversational UI. Er verschijnt een textwolkje, zonder JS verschijnt dit niet. De gebruiker kan wel nog gewoon een antwoord geven wat blijft staan in de balk, dit wordt doorgestuurd naar de server.`_
+_`Ik heb gelet op de core functionaliteit, de gebruiker moet herinneringen op kunnen slaan. In dit voorbeeld wil de gebruiker een titel geven in de Conversational UI. Er verschijnt een tekstwolkje, zonder JS verschijnt dit niet. De gebruiker kan wel nog gewoon een antwoord geven wat blijft staan in de balk, dit wordt doorgestuurd naar de server.`_
 
 <details> 
 <summary>Criteria</summary>
@@ -45,11 +46,11 @@ Tijdens de gehele meesterproef zijn we in contact geweest met de klant. Iedere w
 
 In de afgelopen 5 weken heb ik vooral gemerkt dat ik het soms lastig vond als mijn voorkeur naar een andere keuze ging als dat de klant wilde. Naarmate we verder kwamen in de meesterproef kon ik hier een stuk beter mee omgaan, en durfde ik ook meer uit te leggen wat mijn mening was en waarom. Doordat ik mijn mening deelde met de opdrachtgever werden er soms ook andere keuzes gemaakt en dat vond ik super leuk. 
 
-De klant had al een grot onderzoek gedaan naar de invloed van muziek op Alzheimer patienten. We probeerde met vragen zo veel mogelijk van hun kennis te gebruiken voor de doelgroep. De vragen en presentaties voor het contact met de opdrachtgever bereidde we met het team van te voren voor. Dit deden we om een zo duidelijk mogelijk verhaal over te brengen. 
+De klant had al een groot onderzoek gedaan naar de invloed van muziek op Alzheimer patiënten. We probeerde met vragen zo veel mogelijk van hun kennis te gebruiken voor de doelgroep. De vragen en presentaties voor het contact met de opdrachtgever bereidde we met het team van te voren voor. Dit deden we om een zo duidelijk mogelijk verhaal over te brengen. 
 
 De app moet makkelijk te begrijpen zijn voor alle verzorgers van de patiënten. Om een duidelijk beeld te krijgen van de punten die het meest van belang waren voor het product schreven we een User Scenario. 
 
-De User needs stonden voorop. De app moet makkelijk in gebruik zijn voor alle verzorgers van de patiënten. Om duidelijk te hebben voor wie we een product ontwikkelen schreven we een User Scenario. Met deze informatie zijn we begonnen met de eerste iteratie van de applicatie. Door feedback van de opdrachtgever konden we wekelijks verder itereren. 
+De User needs stonden voorop. De app moet makkelijk in gebruik zijn voor alle verzorgers van de patiënten. Om duidelijkheid te hebben voor wie we een product ontwikkelen schreven we een User Scenario. Met deze informatie zijn we begonnen met de eerste iteratie van de applicatie. Door feedback van de opdrachtgever konden we wekelijks verder itereren. 
 
 <details> 
 <summary>Criteria</summary>
@@ -88,9 +89,7 @@ We hebben geen tijd gestoken in het optimaliseren van de applicatie. Dit had ik 
 
 # Samenwerking
 
-In een team van 5 studenten heb ik tijdens de meesterproef gewerkt aan het project Glory Days. De samenwerking verliep erg goed. Iedere ochtend hadden we een overleg waar iedereen stond, wat er nog moest gebeuren en wie wat ging oppakken. Zodra iemand een vraag had sprong de rest snel bij. De communicatie verliep via Discord en Slack. 
-
-Van de samenwerking heb ik heel veel geleerd. Ik had nog nooit met meerdere mensen aan dezelfde codebase gewerkt, dus ook nog geen ervaring met branches en mergen. Ik begrijp nu precies hoe het werkt, hoe je het toepast en hoe je merge conflicten oplost. 
+Van de samenwerking heb ik heel veel geleerd. Ik had nog nooit met meerdere mensen aan dezelfde codebase gewerkt, dus ook nog geen ervaring met branches en mergen. Ik begrijp inmiddels hoe het werkt, hoe je het toepast en hoe je merge conflicten oplost. 
 
 Voor het schrijven van code hebben we onderling duidelijke afspraken gemaakt zodat de code voor iedereen goed leesbaar is en consistent blijft. De afspraken zijn terug te vinden in de [Product Biografie](https://docs.google.com/document/d/1ZHJ0GPF6hbhFWCe6c8X16jg4N3rA1Qc65oektshCG64/edit).
 
